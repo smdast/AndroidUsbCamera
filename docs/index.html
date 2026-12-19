@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Android USBカメラ｜ダウンロードと使い方</title>
+<meta name="description" content="AndroidスマホをWindows 11のWebカメラとマイクに。Wi-FiとUSBテザリングに対応。Windows版とAndroid版のダウンロード、インストール手順、接続方法を紹介します。">
+<meta name="theme-color" content="#f8faf6">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+<a class="skip" href="#download">ダウンロードへ移動</a>
+<header><div class="wrap bar">
+<a href="#top" class="brand"><img src="icon.svg" width="36" height="36" alt="">Android USBカメラ</a>
+<nav aria-label="ページ内メニュー"><a href="#install">インストール</a><a href="#usage">使い方</a><a href="#help">よくある質問</a></nav>
+<a class="git" href="https://github.com/smdast/AndroidUsbCamera">GitHub <span aria-hidden="true">↗</span></a>
+</div></header>
+<main>
+<section class="hero wrap" aria-labelledby="intro">
+<div class="lead">
+<a class="tag" href="https://github.com/smdast/AndroidUsbCamera/releases/tag/v0.9"><span></span>v0.9　プレビュー版</a>
+<h1 id="intro">スマホを、<br>PCの<span>カメラと<br>マイク</span>に。</h1>
+<p>Androidの映像と音声をWindows 11の通話アプリで使えます。Wi-FiとUSB共有に対応。開発者モードは不要です。</p>
+<div id="download">
+<a class="btn win" aria-label="Windows版をダウンロード（Windows 11 x64用 MSI）" href="https://github.com/smdast/AndroidUsbCamera/releases/download/v0.9/AndroidUsbCamera-Setup-v0.9.msi">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M1 1h10v10H1zM13 1h10v10H13zM1 13h10v10H1zM13 13h10v10H13z"/></svg>
+<span>Windows版<small>11 x64 · MSI · 1.30 MB</small></span><span class="down" aria-hidden="true">↓</span></a>
+<a class="btn android" id="android" aria-label="Android版をダウンロード（Android 10以上のAPK）" href="https://github.com/smdast/AndroidUsbCamera/releases/download/v0.9/AndroidUsbCamera-v0.9.apk">
+<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="1" width="14" height="22" rx="3"/><path d="M10 19h4"/></svg>
+<span>Android版<small>10以上 · APK · 2.17 MB</small></span><span class="down" aria-hidden="true">↓</span></a>
+</div>
+<div class="tools">
+<button popovertarget="qr" type="button"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 17 17" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 1h5v5H1zM11 1h5v5h-5zM1 11h5v5H1zM10 9v4h3v3m3 0v-3m-2-3h3"/></svg>スマホで開く</button>
+<a href="https://github.com/smdast/AndroidUsbCamera/releases/download/v0.9/SHA256SUMS.txt">SHA-256 を確認</a>
+</div>
+<div id="qr" popover="auto"><button type="button" popovertarget="qr" popovertargetaction="hide" aria-label="閉じる">×</button><strong>スマホでこのページを開く</strong><img width="222" height="222" src="qr.svg" alt="Android版ダウンロード欄へのQRコード"><p>カメラで読み取り、<br>「Android版」をタップします。</p></div>
+</div>
+<img class="art" src="devices.svg" width="640" height="464" alt="スマホで撮った山と湖の風景をパソコンで受信するイメージ">
+</section>
+<section id="install" class="guide"><div class="wrap">
+<p class="eyebrow">SETUP</p>
+<h2>インストールと初回接続</h2>
+<p class="sub">PCとスマホに、それぞれのアプリをインストールします。</p>
+<div class="steps">
+<article><h3>Windows版を入れる</h3>
+<p>PCで<a href="https://github.com/smdast/AndroidUsbCamera/releases/download/v0.9/AndroidUsbCamera-Setup-v0.9.msi">Windows版（MSI）</a>を開き、管理者権限の確認後、スタートから<strong>「Android USBカメラ」</strong>を起動します。</p>
+<p class="note">MSIには発行元の電子署名がありません。ダウンロード元と<a href="#verify">ファイルのハッシュ</a>を確認してください。</p>
+<details><summary>スマホのマイクも使いたい場合</summary>
+<p>Windowsアプリの「マイク設定」を開きます。VB-CABLEが未導入なら、同梱のセットアップを開き、<b>Install Driver</b> を押してPCを再起動します。導入済みの場合は再インストール不要です。</p>
+<p>カメラだけ使う場合は、この手順を省けます。VB-CABLEを開けないときは映像のみ配信します。</p></details>
+</article>
+<article><h3>Android版を入れる</h3>
+<p>スマホで<a href="https://github.com/smdast/AndroidUsbCamera/releases/download/v0.9/AndroidUsbCamera-v0.9.apk">Android版（APK）</a>を開き、「インストール」をタップします。Google Play外からのインストールです。</p>
+<p>許可を求められたら、ファイルを開いたブラウザーなどの「この提供元のアプリを許可」を確認します。インストール後は許可をオフに戻せます。</p>
+<p class="note">開発中のテスト版とは署名が異なります。<a href="#update">テスト版をお使いの方へ</a></p>
+</article>
+<article><h3>接続方法を選ぶ</h3>
+<div class="modes">
+<input type="radio" name="mode" id="wifi" checked><label for="wifi">Wi-Fi</label>
+<input type="radio" name="mode" id="usb"><label for="usb">USB共有</label>
+<div class="wireless"><p>PCとスマホを同じ信頼できるWi-Fiにつなぎ、Androidアプリで<strong>「Wi-Fi」</strong>を選びます。端末同士の通信が制限されるゲストWi-Fiでは接続できません。</p></div>
+<div class="wired"><p>データ通信対応のUSBケーブルでPCとつなぎ、Androidの設定で<a href="https://support.google.com/android/answer/9059108?hl=ja">USBテザリング</a>をオンにします。アプリに戻って<strong>「USB共有」</strong>を選びます。</p><p class="note">PCの他の通信にもスマホの回線が使われ、契約によっては追加料金がかかります。使い終わったらテザリングをオフにしてください。</p></div>
+</div>
+<p>次にAndroidで前面か背面を選び、<strong>「配信を開始」</strong>を押します。カメラの使用を許可し、音声も送る場合はマイクの使用を許可します。</p>
+</article>
+<article><h3>PCを登録する</h3>
+<p>Windowsの一覧でスマホを選び、<strong>「登録して開始」</strong>を押します。両方の画面に表示された8桁の番号が一致したときだけ、Androidで<strong>「数字が一致したので許可」</strong>を押してください。</p>
+<p>Windowsに「配信中」と表示され、受信映像の fps が変化すれば接続完了です。音声を送っている場合は、話すとマイク入力の数値も変わります。</p>
+</article>
+<article><h3>通話アプリで選ぶ</h3>
+<p>通話アプリの映像・音声設定を開き、次の入力先を選びます。</p>
+<dl class="devices"><dt>カメラ</dt><dd>Android USB Camera (Windows Virtual Camera)</dd><dt>マイク</dt><dd>CABLE Output</dd></dl>
+<p class="note">「CABLE Input」はWindowsアプリが音声を送り込む再生デバイスです。通話アプリのマイクには「CABLE Output」を選びます。</p></article>
+</div>
+</div></section>
+<section id="usage" class="wrap block">
+<p class="eyebrow">CONTROLS</p><h2>配信の操作方法</h2>
+<div class="cards">
+<article><h3>次回からの接続</h3><p>Androidで「配信を開始」を押し、Windowsで登録済みの端末を選んで「配信を開始」を押します。確認番号の照合は初回のみです。</p></article>
+<article><h3>PCから開始する</h3><p>Androidで通知を許可し、「PCからの開始を許可」を押します。待機中はカメラとマイクは停止しています。画面を消しても登録済みPCから開始できます。</p></article>
+<article><h3>レンズと画面の向き</h3><p>配信中にWindowsの「カメラ」で前面・背面を切り替えられます。対応機種では広角・超広角・望遠も選べます。自動回転を有効にすると映像が画面の向きに追従します。</p></article>
+<article><h3>画質・音質を変える</h3><p>停止中に「画質・音質設定」を開きます。まずは720p・30 fpsで試し、画質を上げたい場合は1080p・12 Mbpsを目安にします。音声は最大48 kHz、ステレオに対応します。</p></article>
+<article><h3>画面を閉じる</h3><p>Androidの画面を消したり、Windowsの「×」でウィンドウを閉じたりしても配信は続きます。Windowsの通知領域からアイコンを選ぶと画面に戻れます。</p></article>
+<article><h3>配信と待機を終了する</h3><p>Windowsで「停止」を押します。PCからの開始を許可していた場合は、Androidの通知から待機も終了します。Windowsアプリは通知領域から「アプリを終了」を選びます。</p></article>
+</div>
+</section>
+<section id="help" class="guide"><div class="wrap faq">
+<div><p class="eyebrow">SUPPORT</p><h2>よくある質問</h2><a href="https://github.com/smdast/AndroidUsbCamera/issues">不具合を報告する ↗</a></div>
+<div>
+<details><summary>Windowsの一覧にスマホが出ない</summary><p>Androidで接続待ちになっていることを確認し、Windowsで「一覧を更新」を押します。見つからなければAndroidに表示されたIPアドレスを入力して「IPで検索」を押してください。双方が同じプライベートIPv4サブネットにある必要があります。</p><p>USB共有の場合は、AndroidのUSBテザリングをオフにしてから再度オンにし、アプリで接続待ちをやり直してください。通常の接続では「ADBに切替」は使いません。</p></details>
+<details><summary>映像が黒い、または途切れる</summary><p>配信を停止してWindowsの「出力テスト」を押し、カメラアプリで8秒間のカラーバーが出るか確認します。映像が途切れる場合は「画質・音質設定」で受信バッファを60 msから120、200 msと増やしてみてください。長くするほど遅延も増えます。</p><p>縦向きの左右の黒い余白は、映像の縦横比を保つためのものです。</p></details>
+<details><summary>音が出ない、マイクが見つからない</summary><p>Androidのマイク権限と、Windowsの「マイク設定」を確認してください。VB-CABLE導入後は再起動が必要です。「出力テスト」中にWindowsの「設定 → システム → サウンド → 入力」で CABLE Output のレベルを確認できます。</p></details>
+<details><summary>別のPCに登録したい</summary><p>Androidで配信と待機を終了し、「PC登録を解除」を押します。新しいPCで最初の登録手順を繰り返してください。</p></details>
+<details><summary>映像や音声は保存される？</summary><p>本アプリは映像と音声をファイルに保存せず、Wi-Fi・USB共有ではスマホからPCへTLSで暗号化して直接送ります。通話アプリの録画や配信設定は別途確認してください。</p></details>
+<details id="verify"><summary>ダウンロードしたファイルを確認したい</summary><p><a href="https://github.com/smdast/AndroidUsbCamera/releases/download/v0.9/SHA256SUMS.txt">SHA-256の一覧</a>を開き、保存先のフォルダーでPowerShellから以下を実行します。ファイル名に対応する値と照合してください。</p><pre>Get-FileHash .\AndroidUsbCamera-Setup-v0.9.msi
+Get-FileHash .\AndroidUsbCamera-v0.9.apk</pre></details>
+<details id="update"><summary>更新・削除するには？</summary><p>Windowsでは本アプリと使用中の通話アプリを終了し、新しいMSIを開きます。削除は「設定 → アプリ → インストールされているアプリ」から行います。別途導入したVB-CABLEは残ります。</p><p>Androidで開発用のテスト版から公開版へ移る場合、署名が違うため上書きできません。テスト版をアンインストールするとPC登録と設定が消えます。公開版をインストールしたら再登録してください。</p></details>
+</div></div></section>
+</main>
+<footer class="wrap"><a class="brand" href="#top"><img src="icon.svg" width="30" height="30" alt="">Android USBカメラ</a><a href="https://github.com/smdast/AndroidUsbCamera/releases/tag/v0.9">リリースノート ↗</a>
+<p>Windows版に同梱するVB-CABLEは <a href="https://www.vb-cable.com/">VB-Audio</a> のドネーションウェアです。<a href="https://vb-audio.com/Cable/">寄付やライセンス購入</a>で支援できます。組織利用は<a href="https://vb-audio.com/Services/licensing.htm">利用条件</a>をご確認ください。</p></footer>
+<script>
+function showAnswer() {
+  const target = document.getElementById(location.hash.slice(1))
+  if (target instanceof HTMLDetailsElement) target.open = true
+}
+addEventListener('hashchange', showAnswer)
+showAnswer()
+</script>
+</body></html>

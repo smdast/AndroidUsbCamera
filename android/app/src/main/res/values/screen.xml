@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="screen_canvas">#EFF4F8</color>
+    <color name="screen_surface">#FFFFFF</color>
+    <color name="screen_border">#D9E3EC</color>
+    <color name="screen_ink">#132A3D</color>
+    <color name="screen_secondary">#4D6274</color>
+    <color name="screen_brand">#155FB3</color>
+    <color name="screen_press_light">#240F4B8D</color>
+    <color name="screen_press_on_color">#33FFFFFF</color>
+    <color name="screen_segment_track">#EEF3F7</color>
+    <color name="screen_stop">#A62D43</color>
+    <color name="screen_console">#132B40</color>
+    <color name="screen_console_edge">#304A60</color>
+    <color name="screen_console_text">#D6E3EE</color>
+    <color name="screen_console_muted">#A9BFD2</color>
+    <color name="screen_indicator_idle">#9DB5CB</color>
+    <color name="screen_indicator_wait">#FFCB74</color>
+    <color name="screen_indicator_live">#7FE7C8</color>
+
+    <style name="SenderTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:colorAccent">@color/screen_brand</item>
+        <item name="android:windowBackground">@color/screen_canvas</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+
+    <style name="CameraSegment">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:minHeight">48dp</item>
+        <item name="android:button">@null</item>
+        <item name="android:gravity">center</item>
+        <item name="android:paddingStart">6dp</item>
+        <item name="android:paddingEnd">6dp</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:textColor">@color/camera_segment_text</item>
+        <item name="android:background">@drawable/camera_segment</item>
+    </style>
+</resources>

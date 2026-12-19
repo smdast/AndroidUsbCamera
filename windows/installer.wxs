@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Wix xmlns="http://wixtoolset.org/schemas/v4/wxs">
+  <Package Name="Android USBカメラ" Manufacturer="Android USB Camera Project"
+           Version="0.9.0" UpgradeCode="{3554B272-94AA-4D2B-A002-7B43064C87C1}"
+           Language="1041" Codepage="932" Scope="perMachine" InstallerVersion="500">
+    <MajorUpgrade DowngradeErrorMessage="A newer version of Android USB Camera is already installed." />
+    <Property Id="WINDOWSNTBUILD" Secure="yes">
+      <RegistrySearch Id="WindowsCurrentBuild" Root="HKLM" Bitness="always64"
+                      Key="SOFTWARE\Microsoft\Windows NT\CurrentVersion" Name="CurrentBuildNumber" Type="raw" />
+    </Property>
+    <Launch Condition="Installed OR (VersionNT64 AND WINDOWSNTBUILD &gt;= 22000)"
+            Message="Android USB Camera requires Windows 11 x64." />
+    <MediaTemplate EmbedCab="yes" />
+
+    <StandardDirectory Id="ProgramFiles64Folder">
+      <Directory Id="INSTALLFOLDER" Name="Android USB Camera">
+        <Directory Id="CableFolder" Name="VB-CABLE">
+          <Component Id="CablePackage" Guid="{B82236D1-CA93-4AEC-AB85-7036F3615BBB}" Bitness="always64">
+          <File Source="$(var.CableDir)\pin_in.ico" />
+          <File Source="$(var.CableDir)\pin_out.ico" />
+          <File Source="$(var.CableDir)\readme.txt" />
+          <File Source="$(var.CableDir)\vbaudio_cable64_2003.cat" />
+          <File Source="$(var.CableDir)\vbaudio_cable64_2003.sys" />
+          <File Source="$(var.CableDir)\vbaudio_cable64_vista.cat" />
+          <File Source="$(var.CableDir)\vbaudio_cable64_vista.sys" />
+          <File Source="$(var.CableDir)\vbaudio_cable64_win10.cat" />
+          <File Source="$(var.CableDir)\vbaudio_cable64_win10.sys" />
+          <File Source="$(var.CableDir)\vbaudio_cable64_win7.cat" />
+          <File Source="$(var.CableDir)\vbaudio_cable64_win7.sys" />
+          <File Source="$(var.CableDir)\vbaudio_cable64arm_win10.sys" />
+          <File Source="$(var.CableDir)\vbaudio_cable_2003.cat" />
+          <File Source="$(var.CableDir)\vbaudio_cable_2003.sys" />
+          <File Source="$(var.CableDir)\vbaudio_cable_vista.cat" />
+          <File Source="$(var.CableDir)\vbaudio_cable_vista.sys" />
+          <File Source="$(var.CableDir)\vbaudio_cable_win7.cat" />
+          <File Source="$(var.CableDir)\vbaudio_cable_win7.sys" />
+          <File Source="$(var.CableDir)\vbaudio_cable_xp.cat" />
+          <File Source="$(var.CableDir)\vbaudio_cable_xp.sys" />
+          <File Source="$(var.CableDir)\VBCABLE_ControlPanel.exe" />
+          <File Source="$(var.CableDir)\VBCABLE_Setup.exe" />
+          <File Source="$(var.CableDir)\VBCABLE_Setup_x64.exe" KeyPath="yes" />
+          <File Source="$(var.CableDir)\vbMmeCable64_2003.inf" />
+          <File Source="$(var.CableDir)\vbMmeCable64_vista.inf" />
+          <File Source="$(var.CableDir)\vbMmeCable64_win10.inf" />
+          <File Source="$(var.CableDir)\vbMmeCable64_win7.inf" />
+          <File Source="$(var.CableDir)\vbMmeCable_2003.inf" />
+          <File Source="$(var.CableDir)\vbMmeCable_vista.inf" />
+          <File Source="$(var.CableDir)\vbMmeCable_win7.inf" />
+          <File Source="$(var.CableDir)\vbMmeCable_xp.inf" />
+          </Component>
+        </Directory>
+        <Component Id="Receiver" Guid="{F46C7170-F510-44E7-8655-ACA2CA44E8D0}" Bitness="always64">
+          <File Id="ReceiverExe" Source="$(var.BuildDir)\AndroidUsbCamera.exe" KeyPath="yes">
+            <Shortcut Id="StartMenuShortcut" Directory="ProgramMenuFolder"
+                      Name="Android USBカメラ" WorkingDirectory="INSTALLFOLDER" Advertise="yes" />
+          </File>
+        </Component>
+        <Component Id="CameraSource" Guid="{24F7A4B0-6EAC-41A5-89C8-595A31D84AC7}" Bitness="always64">
+          <File Id="CameraDll" Source="$(var.BuildDir)\UsbCameraSource.dll" KeyPath="yes">
+            <PermissionEx Sddl="D:AI(A;;FA;;;SY)(A;;FA;;;BA)(A;;0x1200a9;;;BU)(A;;0x1200a9;;;LS)" />
+          </File>
+          <RegistryKey Root="HKLM" Key="Software\Classes\CLSID\{531A4D80-4BCE-45B9-A0DF-4213A67B4825}\InprocServer32">
+            <RegistryValue Type="string" Value="[#CameraDll]" />
+            <RegistryValue Name="ThreadingModel" Type="string" Value="Both" />
+          </RegistryKey>
+        </Component>
+      </Directory>
+    </StandardDirectory>
+
+    <Feature Id="Main">
+      <ComponentRef Id="Receiver" />
+      <ComponentRef Id="CablePackage" />
+      <ComponentRef Id="CameraSource" />
+    </Feature>
+  </Package>
+</Wix>

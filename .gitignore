@@ -1,0 +1,17 @@
+android/.gradle/
+android/.kotlin/
+android/.idea/
+android/local.properties
+**/build/
+out/
+*.jks
+*.keystore
+*.p12
+*.pem
+*.dpapi
+*.apk
+*.msi
+*.idsig
+/dist/
+/windows/out/
+.vs/

@@ -1,0 +1,273 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/viewport"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/screen_canvas"
+    android:clipToPadding="false"
+    android:fillViewport="true"
+    android:scrollbars="none">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:id="@+id/page"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <ImageView
+                    android:layout_width="42dp"
+                    android:layout_height="42dp"
+                    android:contentDescription="@null"
+                    android:importantForAccessibility="no"
+                    android:src="@drawable/ic_camera"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="12dp"
+                    android:accessibilityHeading="true"
+                    android:fontFamily="sans-serif-medium"
+                    android:text="@string/app_name"
+                    android:textColor="@color/screen_ink"
+                    android:textSize="25sp"/>
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/panels"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="202dp"
+                android:orientation="vertical">
+
+                <LinearLayout
+                    android:id="@+id/controls"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/card_controls"
+                    android:orientation="vertical"
+                    android:padding="20dp">
+
+                    <RadioGroup
+                        android:id="@+id/links"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="12dp"
+                        android:background="@drawable/segment_track"
+                        android:orientation="horizontal"
+                        android:padding="4dp">
+                        <RadioButton
+                            android:id="@+id/wifi"
+                            style="@style/CameraSegment"
+                            android:text="@string/wifi"/>
+                        <RadioButton
+                            android:id="@+id/tether"
+                            style="@style/CameraSegment"
+                            android:text="@string/usb_share"/>
+                        <RadioButton
+                            android:id="@+id/adb"
+                            style="@style/CameraSegment"
+                            android:text="@string/adb"/>
+                    </RadioGroup>
+                    <TextView
+                        android:id="@+id/camera_heading"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:accessibilityHeading="true"
+                        android:fontFamily="sans-serif-medium"
+                        android:text="@string/camera_heading"
+                        android:textColor="@color/screen_ink"
+                        android:textSize="16sp"/>
+
+                    <RadioGroup
+                        android:id="@+id/cameras"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="10dp"
+                        android:background="@drawable/segment_track"
+                        android:checkedButton="@+id/front_camera"
+                        android:orientation="horizontal"
+                        android:padding="4dp">
+
+                        <RadioButton
+                            android:id="@id/front_camera"
+                            style="@style/CameraSegment"
+                            android:text="@string/front_camera"/>
+
+                        <RadioButton
+                            android:id="@+id/rear_camera"
+                            style="@style/CameraSegment"
+                            android:layout_marginStart="4dp"
+                            android:text="@string/rear_camera"/>
+                    </RadioGroup>
+
+                    <Button
+                        android:id="@+id/stream_action"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="16dp"
+                        android:elevation="0dp"
+                        android:fontFamily="sans-serif-medium"
+                        android:minHeight="52dp"
+                        android:paddingStart="16dp"
+                        android:paddingEnd="16dp"
+                        android:stateListAnimator="@null"
+                        android:text="@string/start_stream"
+                        android:textAllCaps="false"
+                        android:textColor="@color/screen_surface"
+                        android:textSize="16sp"/>
+
+                    <Button
+                        android:id="@+id/remote_action"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="6dp"
+                        android:background="?android:attr/selectableItemBackground"
+                        android:fontFamily="sans-serif-medium"
+                        android:minHeight="48dp"
+                        android:stateListAnimator="@null"
+                        android:text="@string/remote_button"
+                        android:textAllCaps="false"
+                        android:textColor="@color/screen_brand"
+                        android:textSize="14sp"
+                        android:visibility="gone"/>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/connection"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="14dp"
+                    android:background="@drawable/card_connection"
+                    android:orientation="vertical"
+                    android:padding="20dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal">
+
+                        <View
+                            android:id="@+id/indicator"
+                            android:layout_width="8dp"
+                            android:layout_height="8dp"
+                            android:importantForAccessibility="no"/>
+
+                        <TextView
+                            android:id="@+id/status_heading"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="10dp"
+                            android:accessibilityHeading="true"
+                            android:accessibilityLiveRegion="polite"
+                            android:fontFamily="sans-serif-medium"
+                            android:textColor="@color/screen_surface"
+                            android:textSize="18sp"/>
+                    </LinearLayout>
+
+                    <TextView
+                        android:id="@+id/status_details"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:lineSpacingExtra="2dp"
+                        android:textColor="@color/screen_console_text"
+                        android:textSize="15sp"/>
+
+                    <Button
+                        android:id="@+id/open_settings"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/open_settings"
+                        android:textColor="@color/screen_console_text"
+                        android:background="?android:attr/selectableItemBackground"/>
+
+                    <LinearLayout
+                        android:id="@+id/pairing_code"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="14dp"
+                        android:orientation="vertical"
+                        android:visibility="gone">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/code_label"
+                            android:textColor="@color/screen_console_muted"
+                            android:textSize="13sp"/>
+
+                        <TextView
+                            android:id="@+id/code_digits"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="monospace"
+                            android:letterSpacing="0.09"
+                            android:textDirection="ltr"
+                            android:textColor="@color/screen_indicator_live"
+                            android:textSize="30sp"/>
+                        <Button
+                            android:id="@+id/approve"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:backgroundTint="@color/screen_indicator_live"
+                            android:text="@string/approve"
+                            android:textColor="@color/screen_ink"/>
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:id="@+id/pairing_footer"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="12dp"
+                        android:orientation="vertical">
+
+                        <View
+                            android:layout_width="match_parent"
+                            android:layout_height="1dp"
+                            android:background="@color/screen_console_edge"
+                            android:importantForAccessibility="no"/>
+
+                        <TextView
+                            android:id="@+id/pairing_hint"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="11dp"
+                            android:textColor="@color/screen_console_muted"
+                            android:textSize="13sp"/>
+
+                        <Button
+                            android:id="@+id/forget_pc"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_gravity="start"
+                            android:background="?android:attr/selectableItemBackground"
+                            android:fontFamily="sans-serif-medium"
+                            android:minHeight="48dp"
+                            android:minWidth="48dp"
+                            android:paddingStart="0dp"
+                            android:paddingEnd="12dp"
+                            android:stateListAnimator="@null"
+                            android:text="@string/forget_pc"
+                            android:textAllCaps="false"
+                            android:textColor="@color/screen_console_text"
+                            android:textSize="13sp"/>
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

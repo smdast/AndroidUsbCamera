@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 464" fill="none">
+<title>スマートフォンで撮った山と湖の風景がパソコンに届く様子</title>
+<defs>
+ <linearGradient id="sky" x1="0" x2="0" y2="1"><stop stop-color="#6ecad4"/><stop offset=".32" stop-color="#f4e5bd"/><stop offset=".57" stop-color="#ffc889"/><stop offset="1" stop-color="#f77860"/></linearGradient>
+ <linearGradient id="lake" x1="0" x2=".4" y2="1"><stop stop-color="#fab486"/><stop offset=".32" stop-color="#86cdc1"/><stop offset="1" stop-color="#0a878b"/></linearGradient>
+ <linearGradient id="metal"><stop stop-color="#749597"/><stop offset=".08" stop-color="#e0eeea"/><stop offset=".48" stop-color="#c0d5d4"/><stop offset=".92" stop-color="#c8dcda"/><stop offset="1" stop-color="#779697"/></linearGradient>
+ <pattern id="grid" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.35" fill="#78afaa" opacity=".42"/></pattern>
+ <filter id="shadow" x="-50%" y="-100%" width="200%" height="300%"><feGaussianBlur stdDeviation="10"/></filter>
+ <clipPath id="screen"><rect width="448" height="252" rx="8"/></clipPath>
+ <clipPath id="phone"><rect width="150" height="296" rx="19"/></clipPath>
+ <path id="tree" d="M0 0l-5 13h2l-6 11h4l-8 14h11v6h4v-6h11L5 24h4L3 13h2Z"/>
+ <g id="trees"><use href="#tree"/><use href="#tree" transform="translate(15 13) scale(.75)"/><use href="#tree" transform="translate(28 5) scale(1.1)"/><use href="#tree" transform="translate(48 23) scale(.62)"/><use href="#tree" transform="translate(60 13) scale(.9)"/></g>
+ <g id="scene">
+  <path fill="url(#sky)" d="M0 0h448v252H0z"/>
+  <circle cx="248" cy="104" r="61" fill="#ffdc9d" opacity=".52"/>
+  <circle cx="248" cy="104" r="43" fill="#fff3bf"/>
+  <path d="M0 96L70 71l41 22 45-16 51 33 31 12 29-15 14 3 57-39 58 19 52-20v109H0" fill="#f89267"/>
+  <path d="M0 55l59 17 51 35 18-6 78 35 39-3 70-28 50 17 83-55v120H0" fill="#bb7874"/>
+  <path d="M0 70l79 31 62 18 52 22 52 8 57-16 33-13 50-15 63-36v121H0" fill="#53677a"/>
+  <path d="M0 150h448v102H0z" fill="url(#lake)"/>
+  <path d="M204 152h77l-32 4 17 2-37 2 52 2-43 3 30 2-46 3 29 3-13 3 49 1-65 3 34 3-29 2 52 2-23 2-51 1 30-3-20-2 25-3-47-4 33-4-22-2 19-4-36-3 40-4-21-1 25-4z" fill="#ffe2a3"/>
+  <path d="M0 85Q31 90 80 117t76 29l54 6H0z" fill="#13666d"/>
+  <path d="M448 89l-49 22-7-1-34 22-18 4-29 13-37 5 174-2z" fill="#13666d"/>
+  <path d="M448 104l-33 12-38 21-15 1-29 15-31 6h146zM0 113l87 26 34 15 45 3 18 6H0" fill="#0d4b51"/>
+  <path stroke="#e8fbda" stroke-width="1.4" opacity=".7" d="M78 176h35m25-9h48m-22 9h27m-66 12h56m147-17h37m-62 12h23m-56 15h46m-157 4h68m-119 9h32m44 5h51"/>
+  <g fill="#0c5555">
+   <use href="#trees" transform="translate(388 97) scale(.65)"/>
+   <use href="#trees" transform="translate(318 136) scale(.35)"/>
+   <use href="#trees" transform="translate(105 136) scale(.38)"/>
+   <use href="#trees" transform="translate(72 122) scale(.7)"/>
+   <path d="M448 150v102H214q34-13 77-20t58-22l10-22z"/>
+   <use href="#trees" transform="translate(366 139) scale(1.45)"/><use href="#trees" transform="translate(319 183) scale(.95)"/>
+  </g>
+  <g fill="#092f3b">
+   <path d="M0 168q48 12 85 39t131 45H0M287 252q37-12 54-26l27-5 80-59v90z"/>
+   <use href="#trees" transform="translate(-2 97) scale(2.7)"/>
+   <use href="#trees" transform="translate(85 187) scale(1.2)"/>
+   <use href="#trees" transform="translate(395 90) scale(2.6)"/>
+   <use href="#trees" transform="translate(353 178) scale(1.25)"/>
+   <path d="M231 197l24-2-6 5h-12zM240 194l3-18v18zM245 194v-17l8 16z"/>
+  </g>
+  <g stroke="#274b57" stroke-width="1.8" stroke-linecap="round"><path d="M193 58q7-1 10 4 4-7 10-7m-39 12q5 0 7 3 2-4 7-4m24-23q4-1 8 3 3-5 7-5"/></g>
+ </g>
+</defs>
+<ellipse cx="334" cy="231" rx="271" ry="213" fill="#d9ede3" transform="rotate(-16 334 231)"/>
+<path fill="url(#grid)" d="M438 13h180v118H438zM13 200h105v181H13z"/>
+<ellipse cx="344" cy="385" rx="278" ry="12" fill="#265c55" opacity=".24" filter="url(#shadow)"/>
+<rect x="128" y="79" width="478" height="299" rx="21" fill="#163342" stroke="#506971" stroke-width="3"/>
+<path fill="#08212d" d="M131 101q0-19 18-19h436q18 0 18 19v269H131z"/>
+<circle cx="367" cy="89" r="3" fill="#365760"/>
+<g transform="translate(143 98)" clip-path="url(#screen)">
+ <use href="#scene"/>
+ <rect x="360" y="15" width="71" height="27" rx="13.5" fill="#062d3d" opacity=".88"/>
+ <circle cx="375" cy="28" r="4" fill="#8df2bc"/><text x="385" y="32.5" fill="white" font-family="Arial,sans-serif" font-size="12" font-weight="bold" letter-spacing="1">LIVE</text>
+ <rect x="185" y="206" width="78" height="34" rx="17" fill="#08212d" opacity=".84"/>
+ <g stroke="white" stroke-width="1.6"><rect x="201" y="215" width="7" height="11" rx="3.5"/><path d="M198 222a6.5 6.5 0 0 0 13 0m-6.5 7v3m-4 0h8"/><rect x="233" y="217" width="12" height="12" rx="2"/><path d="M245 221l6-3v10l-6-3"/></g>
+</g>
+<path fill="url(#metal)" d="M103 365h528v8q-3 13-37 13H140q-34 0-37-13z"/><path d="M318 365h98q-1 8-11 8h-76q-10 0-11-8" fill="#8ca8aa"/>
+<ellipse cx="129" cy="418" rx="92" ry="12" fill="#1d524d" opacity=".29" filter="url(#shadow)"/>
+<g transform="translate(38 109) rotate(-7 86 154)">
+ <rect width="172" height="318" rx="30" fill="#0b2230" stroke="#54777c" stroke-width="3"/>
+ <path d="M173 60v39m0 17v24" stroke="#365961" stroke-width="4" stroke-linecap="round"/>
+ <g transform="translate(11 11)" clip-path="url(#phone)">
+  <use href="#scene" transform="translate(-211 0) scale(1.18)"/>
+  <circle cx="75" cy="12" r="5" fill="#0b2230"/>
+  <path d="M16 73V60h14m90 0h14v13M16 196v13h14m90 0h14v-13" stroke="white" stroke-width="2"/>
+  <rect x="0" y="233" width="150" height="65" fill="#0a2330" opacity=".88"/>
+  <path d="M22 261v6m7-12v18m7-24v30m7-22v14m7-21v28m7-19v10m7-16v22m7-24v26m7-21v16m7-12v8m7-17v26m7-28v30m7-22v14m7-18v22m7-16v10m7-9v8" stroke="#86f0bd" stroke-width="3.7" stroke-linecap="round"/>
+ </g>
+</g>
+<g transform="translate(188 85)"><circle r="40" fill="#075b55" stroke="#f6faf6" stroke-width="5"/><path d="M-20-6q20-18 40 0M-13 2q13-12 26 0M-6 10q6-6 12 0" stroke="white" stroke-width="4" stroke-linecap="round"/><circle cy="17" r="2.8" fill="#8df2bc"/></g>
+</svg>
